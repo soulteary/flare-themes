@@ -17,7 +17,7 @@ env:
   # The commit of Flare the themes are checked against. A theme is read as
   # this source reads it, so the commit is raised when a theme relies on a
   # later one.
-  FLARE_REF: 0dbc84fbf1881fe4861816c45144357f9954f44e
+  FLARE_REF: a5f8333040f77b9de742051c507966f3959318c7 # Flare 0.7.0
 
 jobs:
   themes:
